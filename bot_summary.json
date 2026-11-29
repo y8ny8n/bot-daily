@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 11:59 KST",
+  "generated_at": "2026-11-29 10:45 KST",
   "as_of_trading_day": "2026-11-28",
   "mode": "live",
   "regime": "IDLE",
@@ -14,5 +14,5 @@
     "agg": null,
     "rows": []
   },
-  "skipped_all_count": 6
+  "skipped_all_count": 0
 }
