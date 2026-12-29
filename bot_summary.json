@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28 09:24 KST",
-  "as_of_trading_day": "2026-12-28",
+  "generated_at": "2026-12-29 12:18 KST",
+  "as_of_trading_day": "2026-12-29",
   "mode": "live",
-  "regime": "MOMENTUM",
+  "regime": "MEAN_REVERSION",
   "held": 18,
   "kill_switch": 0,
-  "total_pnl": -336852.0,
-  "day_change": -25790,
+  "total_pnl": -334092.0,
+  "day_change": 17558,
   "win_rate": 44.5,
   "open_positions": 28,
   "skipped_kr": {
@@ -14,5 +14,5 @@
     "agg": null,
     "rows": []
   },
-  "skipped_all_count": 0
+  "skipped_all_count": 1
 }
