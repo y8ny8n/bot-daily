@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30 10:43 KST",
-  "as_of_trading_day": "2026-12-30",
+  "generated_at": "2026-12-31 10:26 KST",
+  "as_of_trading_day": "2026-12-31",
   "mode": "live",
   "regime": "IDLE",
   "held": 18,
   "kill_switch": 0,
-  "total_pnl": -327389.0,
-  "day_change": 4424,
+  "total_pnl": -325111.0,
+  "day_change": -3841,
   "win_rate": 44.5,
   "open_positions": 28,
   "skipped_kr": {
