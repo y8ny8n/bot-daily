@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01 10:44 KST",
-  "as_of_trading_day": "2027-01-01",
+  "generated_at": "2027-01-02 10:45 KST",
+  "as_of_trading_day": "2027-01-02",
   "mode": "live",
   "regime": "IDLE",
   "held": 18,
   "kill_switch": 0,
-  "total_pnl": -337179.0,
-  "day_change": -10975,
+  "total_pnl": -336973.0,
+  "day_change": 0,
   "win_rate": 44.5,
   "open_positions": 28,
   "skipped_kr": {
@@ -14,5 +14,5 @@
     "agg": null,
     "rows": []
   },
-  "skipped_all_count": 0
+  "skipped_all_count": 2
 }
